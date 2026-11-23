@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-16T07:02:32.951Z",
+  "generatedAt": "2026-11-23T07:59:53.646Z",
   "companies": [
     {
       "slug": "swiggy",
@@ -9,14 +9,14 @@
         {
           "platform": "ios",
           "rank": null,
-          "rating": 4.44123,
-          "fetchedAt": "2026-11-16T07:02:30.605Z"
+          "rating": 4.44068,
+          "fetchedAt": "2026-11-23T07:59:50.787Z"
         },
         {
           "platform": "android",
           "rank": null,
-          "rating": 4.5125103,
-          "fetchedAt": "2026-11-16T07:02:30.605Z"
+          "rating": 4.513677,
+          "fetchedAt": "2026-11-23T07:59:50.787Z"
         }
       ]
     },
@@ -28,14 +28,14 @@
         {
           "platform": "ios",
           "rank": null,
-          "rating": 4.66202,
-          "fetchedAt": "2026-11-16T07:02:31.000Z"
+          "rating": 4.66313,
+          "fetchedAt": "2026-11-23T07:59:51.293Z"
         },
         {
           "platform": "android",
           "rank": null,
-          "rating": 4.6926885,
-          "fetchedAt": "2026-11-16T07:02:31.000Z"
+          "rating": 4.696635,
+          "fetchedAt": "2026-11-23T07:59:51.293Z"
         }
       ]
     },
@@ -47,14 +47,14 @@
         {
           "platform": "ios",
           "rank": null,
-          "rating": 4.78132,
-          "fetchedAt": "2026-11-16T07:02:31.237Z"
+          "rating": 4.78153,
+          "fetchedAt": "2026-11-23T07:59:51.540Z"
         },
         {
           "platform": "android",
           "rank": null,
-          "rating": 4.514244,
-          "fetchedAt": "2026-11-16T07:02:31.237Z"
+          "rating": 4.5236187,
+          "fetchedAt": "2026-11-23T07:59:51.540Z"
         }
       ]
     },
@@ -66,14 +66,14 @@
         {
           "platform": "ios",
           "rank": null,
-          "rating": 4.58809,
-          "fetchedAt": "2026-11-16T07:02:31.482Z"
+          "rating": 4.58832,
+          "fetchedAt": "2026-11-23T07:59:51.738Z"
         },
         {
           "platform": "android",
           "rank": null,
-          "rating": 4.3811035,
-          "fetchedAt": "2026-11-16T07:02:31.482Z"
+          "rating": 4.3770995,
+          "fetchedAt": "2026-11-23T07:59:51.738Z"
         }
       ]
     },
@@ -85,14 +85,14 @@
         {
           "platform": "ios",
           "rank": null,
-          "rating": 4.7748,
-          "fetchedAt": "2026-11-16T07:02:31.674Z"
+          "rating": 4.77493,
+          "fetchedAt": "2026-11-23T07:59:51.892Z"
         },
         {
           "platform": "android",
           "rank": null,
-          "rating": 4.755034,
-          "fetchedAt": "2026-11-16T07:02:31.674Z"
+          "rating": 4.756439,
+          "fetchedAt": "2026-11-23T07:59:51.892Z"
         }
       ]
     },
@@ -104,14 +104,14 @@
         {
           "platform": "ios",
           "rank": null,
-          "rating": 4.77111,
-          "fetchedAt": "2026-11-16T07:02:31.874Z"
+          "rating": 4.77108,
+          "fetchedAt": "2026-11-23T07:59:52.270Z"
         },
         {
           "platform": "android",
           "rank": null,
-          "rating": 4.5660477,
-          "fetchedAt": "2026-11-16T07:02:31.874Z"
+          "rating": 4.5662265,
+          "fetchedAt": "2026-11-23T07:59:52.270Z"
         }
       ]
     },
@@ -123,14 +123,14 @@
         {
           "platform": "ios",
           "rank": null,
-          "rating": 4.35938,
-          "fetchedAt": "2026-11-16T07:02:32.116Z"
+          "rating": 4.35871,
+          "fetchedAt": "2026-11-23T07:59:52.568Z"
         },
         {
           "platform": "android",
           "rank": null,
-          "rating": 4.696409,
-          "fetchedAt": "2026-11-16T07:02:32.116Z"
+          "rating": 4.69117,
+          "fetchedAt": "2026-11-23T07:59:52.568Z"
         }
       ]
     },
@@ -142,14 +142,14 @@
         {
           "platform": "ios",
           "rank": null,
-          "rating": 4.59032,
-          "fetchedAt": "2026-11-16T07:02:32.329Z"
+          "rating": 4.59267,
+          "fetchedAt": "2026-11-23T07:59:53.020Z"
         },
         {
           "platform": "android",
           "rank": null,
-          "rating": 4.573144,
-          "fetchedAt": "2026-11-16T07:02:32.329Z"
+          "rating": 4.5742583,
+          "fetchedAt": "2026-11-23T07:59:53.020Z"
         }
       ]
     },
@@ -161,8 +161,8 @@
         {
           "platform": "android",
           "rank": null,
-          "rating": 3.0159361,
-          "fetchedAt": "2026-11-16T07:02:32.545Z"
+          "rating": 3.0347183,
+          "fetchedAt": "2026-11-23T07:59:53.288Z"
         }
       ]
     },
@@ -174,14 +174,14 @@
         {
           "platform": "ios",
           "rank": null,
-          "rating": 4.48271,
-          "fetchedAt": "2026-11-16T07:02:32.704Z"
+          "rating": 4.48252,
+          "fetchedAt": "2026-11-23T07:59:53.448Z"
         },
         {
           "platform": "android",
           "rank": null,
-          "rating": 4.123744,
-          "fetchedAt": "2026-11-16T07:02:32.704Z"
+          "rating": 4.124122,
+          "fetchedAt": "2026-11-23T07:59:53.448Z"
         }
       ]
     }
